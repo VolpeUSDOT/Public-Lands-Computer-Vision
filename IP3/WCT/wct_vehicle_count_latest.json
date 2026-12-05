@@ -1,27 +1,55 @@
 {
   "status": "ok",
-  "timestamp_utc": "2026-12-05T21:10:11.706151+00:00",
+  "timestamp_utc": "2026-12-05T21:15:13.453774+00:00",
   "webcam_page_url": "https://www.ipcamlive.com/willowcreektrail",
   "image_url": "https://s94.ipcamlive.com/streams/5eczbqitmd5lbuwwh/snapshot.jpg",
   "model_path": "yolov8m.pt",
-  "vehicle_count": 1,
-  "detected_vehicle_count": 1,
-  "occupied_spot_count": 1,
-  "empty_spot_count": 16,
-  "tracked_vehicle_count": 1,
+  "vehicle_count": 3,
+  "detected_vehicle_count": 3,
+  "occupied_spot_count": 3,
+  "empty_spot_count": 14,
+  "tracked_vehicle_count": 3,
   "average_vehicle_dwell_seconds": 0.0,
   "detections": [
     {
-      "class_id": 7,
-      "class_name": "truck",
-      "confidence": 0.706476092338562,
+      "class_id": 2,
+      "class_name": "car",
+      "confidence": 0.8912698030471802,
       "xyxy": [
-        95.52003479003906,
-        306.6484680175781,
-        160.7189178466797,
-        341.3155822753906
+        366.88262939453125,
+        328.0923767089844,
+        418.91851806640625,
+        366.7147521972656
       ],
-      "track_id": 6088,
+      "track_id": 6089,
+      "dwell_seconds": 0,
+      "spot_id": "spot_4"
+    },
+    {
+      "class_id": 2,
+      "class_name": "car",
+      "confidence": 0.8294749855995178,
+      "xyxy": [
+        189.00767517089844,
+        321.830078125,
+        245.1371612548828,
+        349.705810546875
+      ],
+      "track_id": 6090,
+      "dwell_seconds": 0,
+      "spot_id": "spot_8"
+    },
+    {
+      "class_id": 2,
+      "class_name": "car",
+      "confidence": 0.5420189499855042,
+      "xyxy": [
+        95.57705688476562,
+        306.99566650390625,
+        160.46585083007812,
+        340.78485107421875
+      ],
+      "track_id": 6091,
       "dwell_seconds": 0,
       "spot_id": "spot_11"
     }
@@ -123,9 +151,20 @@
           377.0
         ]
       ],
-      "status": "Empty",
-      "status_since_utc": "2026-12-05T21:10:11.706151+00:00",
-      "vehicle": null
+      "status": "Occupied",
+      "status_since_utc": "2026-12-05T21:15:13.453774+00:00",
+      "vehicle": {
+        "track_id": 6089,
+        "vehicle_type": "car",
+        "vehicle_bound": [
+          366.88262939453125,
+          328.0923767089844,
+          418.91851806640625,
+          366.7147521972656
+        ],
+        "confidence": 0.8912698030471802,
+        "dwell_seconds": 0
+      }
     },
     {
       "spot_id": "spot_5",
@@ -223,9 +262,20 @@
           360.0
         ]
       ],
-      "status": "Empty",
-      "status_since_utc": "2026-12-05T18:40:12.944970+00:00",
-      "vehicle": null
+      "status": "Occupied",
+      "status_since_utc": "2026-12-05T21:15:13.453774+00:00",
+      "vehicle": {
+        "track_id": 6090,
+        "vehicle_type": "car",
+        "vehicle_bound": [
+          189.00767517089844,
+          321.830078125,
+          245.1371612548828,
+          349.705810546875
+        ],
+        "confidence": 0.8294749855995178,
+        "dwell_seconds": 0
+      }
     },
     {
       "spot_id": "spot_9",
@@ -299,17 +349,17 @@
         ]
       ],
       "status": "Occupied",
-      "status_since_utc": "2026-12-05T21:10:11.706151+00:00",
+      "status_since_utc": "2026-12-05T21:15:13.453774+00:00",
       "vehicle": {
-        "track_id": 6088,
-        "vehicle_type": "truck",
+        "track_id": 6091,
+        "vehicle_type": "car",
         "vehicle_bound": [
-          95.52003479003906,
-          306.6484680175781,
-          160.7189178466797,
-          341.3155822753906
+          95.57705688476562,
+          306.99566650390625,
+          160.46585083007812,
+          340.78485107421875
         ],
-        "confidence": 0.706476092338562,
+        "confidence": 0.5420189499855042,
         "dwell_seconds": 0
       }
     },
@@ -464,7 +514,7 @@
       "vehicle": null
     }
   ],
-  "message": "Detected 1 vehicles; occupied 1 spots",
+  "message": "Detected 3 vehicles; occupied 3 spots",
   "error": null,
   "output_schema": "wct_parking_spot_occupancy_v1"
 }
