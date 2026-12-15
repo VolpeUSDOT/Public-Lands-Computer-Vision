@@ -1,16 +1,31 @@
 {
   "status": "ok",
-  "timestamp_utc": "2026-12-15T16:30:11.874779+00:00",
+  "timestamp_utc": "2026-12-15T16:35:14.635335+00:00",
   "webcam_page_url": "https://www.ipcamlive.com/willowcreektrail",
-  "image_url": "https://s94.ipcamlive.com/streams/5evcyfik2wxsqozdm/snapshot.jpg",
+  "image_url": "https://s94.ipcamlive.com/streams/5er0mkuo4sjy7d2ea/snapshot.jpg",
   "model_path": "yolov8m.pt",
-  "vehicle_count": 0,
-  "detected_vehicle_count": 0,
-  "occupied_spot_count": 0,
-  "empty_spot_count": 17,
-  "tracked_vehicle_count": 0,
-  "average_vehicle_dwell_seconds": null,
-  "detections": [],
+  "vehicle_count": 1,
+  "detected_vehicle_count": 1,
+  "occupied_spot_count": 1,
+  "empty_spot_count": 16,
+  "tracked_vehicle_count": 1,
+  "average_vehicle_dwell_seconds": 0.0,
+  "detections": [
+    {
+      "class_id": 2,
+      "class_name": "car",
+      "confidence": 0.7573692798614502,
+      "xyxy": [
+        39.194305419921875,
+        325.9035339355469,
+        87.17542266845703,
+        352.1404724121094
+      ],
+      "track_id": 483,
+      "dwell_seconds": 0,
+      "spot_id": "spot_14"
+    }
+  ],
   "spots": [
     {
       "spot_id": "spot_1",
@@ -358,9 +373,20 @@
           333.0
         ]
       ],
-      "status": "Empty",
-      "status_since_utc": "2026-12-13T00:00:13.858046+00:00",
-      "vehicle": null
+      "status": "Occupied",
+      "status_since_utc": "2026-12-15T16:35:14.635335+00:00",
+      "vehicle": {
+        "track_id": 483,
+        "vehicle_type": "car",
+        "vehicle_bound": [
+          39.194305419921875,
+          325.9035339355469,
+          87.17542266845703,
+          352.1404724121094
+        ],
+        "confidence": 0.7573692798614502,
+        "dwell_seconds": 0
+      }
     },
     {
       "spot_id": "spot_15",
@@ -438,7 +464,7 @@
       "vehicle": null
     }
   ],
-  "message": "Detected 0 vehicles; occupied 0 spots",
+  "message": "Detected 1 vehicles; occupied 1 spots",
   "error": null,
   "output_schema": "wct_parking_spot_occupancy_v1"
 }
