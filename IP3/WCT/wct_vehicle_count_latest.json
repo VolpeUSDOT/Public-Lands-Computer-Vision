@@ -1,16 +1,31 @@
 {
   "status": "ok",
-  "timestamp_utc": "2026-12-16T22:05:12.008841+00:00",
+  "timestamp_utc": "2026-12-16T22:10:11.462706+00:00",
   "webcam_page_url": "https://www.ipcamlive.com/willowcreektrail",
   "image_url": "https://s94.ipcamlive.com/streams/5eco9wg2gitmkhstm/snapshot.jpg",
   "model_path": "yolov8m.pt",
-  "vehicle_count": 0,
-  "detected_vehicle_count": 0,
-  "occupied_spot_count": 0,
-  "empty_spot_count": 17,
-  "tracked_vehicle_count": 0,
-  "average_vehicle_dwell_seconds": null,
-  "detections": [],
+  "vehicle_count": 1,
+  "detected_vehicle_count": 1,
+  "occupied_spot_count": 1,
+  "empty_spot_count": 16,
+  "tracked_vehicle_count": 1,
+  "average_vehicle_dwell_seconds": 0.0,
+  "detections": [
+    {
+      "class_id": 2,
+      "class_name": "car",
+      "confidence": 0.6026815176010132,
+      "xyxy": [
+        62.590179443359375,
+        311.05206298828125,
+        102.47566223144531,
+        329.36871337890625
+      ],
+      "track_id": 712,
+      "dwell_seconds": 0,
+      "spot_id": "spot_14"
+    }
+  ],
   "spots": [
     {
       "spot_id": "spot_1",
@@ -358,9 +373,20 @@
           333.0
         ]
       ],
-      "status": "Empty",
-      "status_since_utc": "2026-12-15T23:05:11.620547+00:00",
-      "vehicle": null
+      "status": "Occupied",
+      "status_since_utc": "2026-12-16T22:10:11.462706+00:00",
+      "vehicle": {
+        "track_id": 712,
+        "vehicle_type": "car",
+        "vehicle_bound": [
+          62.590179443359375,
+          311.05206298828125,
+          102.47566223144531,
+          329.36871337890625
+        ],
+        "confidence": 0.6026815176010132,
+        "dwell_seconds": 0
+      }
     },
     {
       "spot_id": "spot_15",
@@ -438,7 +464,7 @@
       "vehicle": null
     }
   ],
-  "message": "Detected 0 vehicles; occupied 0 spots",
+  "message": "Detected 1 vehicles; occupied 1 spots",
   "error": null,
   "output_schema": "wct_parking_spot_occupancy_v1"
 }
