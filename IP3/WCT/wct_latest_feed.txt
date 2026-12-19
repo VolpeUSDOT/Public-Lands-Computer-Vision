@@ -1,26 +1,30 @@
 Willow Creek Trail Parking Lot webcam vehicle feed
 status: ok
-timestamp_utc: 2026-12-19T18:25:11.548977+00:00
+timestamp_utc: 2026-12-19T18:30:12.257332+00:00
 webcam_page_url: https://www.ipcamlive.com/willowcreektrail
 image_url: https://s94.ipcamlive.com/streams/5enetfwcrqnrkxes9/snapshot.jpg
 model_path: yolov8m.pt
-vehicle_count: 1
-tracked_vehicle_count: 1
+vehicle_count: 5
+tracked_vehicle_count: 5
 average_vehicle_dwell_seconds: 0.0
-occupied_spot_count: 1
-empty_spot_count: 16
-message: Detected 1 vehicles; occupied 1 spots
+occupied_spot_count: 5
+empty_spot_count: 12
+message: Detected 5 vehicles; occupied 5 spots
 spots:
-- Spot 1 (spot_1): Empty since 2026-12-19T18:20:12.304837+00:00
+- Spot 1 (spot_1): Occupied since 2026-12-19T18:30:12.257332+00:00
+  vehicle: car (track_id=986, confidence=0.505) bound=[542.521484375, 317.14300537109375, 589.266845703125, 362.68353271484375] dwell 0 sec
 - Spot 2 (spot_2): Empty since 2026-12-18T19:00:25.433424+00:00
 - Spot 3 (spot_3): Empty since 2026-12-19T17:50:11.508156+00:00
 - Spot 4 (spot_4): Empty since 2026-12-19T16:05:12.868792+00:00
-- Spot 5 (spot_5): Empty since 2026-12-19T17:05:13.002816+00:00
+- Spot 5 (spot_5): Occupied since 2026-12-19T18:30:12.257332+00:00
+  vehicle: car (track_id=987, confidence=0.377) bound=[342.30865478515625, 318.89373779296875, 398.7618408203125, 359.34820556640625] dwell 0 sec
 - Spot 6 (spot_6): Empty since 2026-12-19T17:55:11.431635+00:00
-- Spot 7 (spot_7): Occupied since 2026-12-19T18:25:11.548977+00:00
-  vehicle: car (track_id=982, confidence=0.620) bound=[222.42831420898438, 318.89129638671875, 280.4321594238281, 347.75482177734375] dwell 0 sec
-- Spot 8 (spot_8): Empty since 2026-12-18T23:50:12.625934+00:00
-- Spot 9 (spot_9): Empty since 2026-12-18T22:20:13.070504+00:00
+- Spot 7 (spot_7): Occupied since 2026-12-19T18:30:12.257332+00:00
+  vehicle: car (track_id=983, confidence=0.780) bound=[222.69195556640625, 319.7086486816406, 280.48968505859375, 348.7205505371094] dwell 0 sec
+- Spot 8 (spot_8): Occupied since 2026-12-19T18:30:12.257332+00:00
+  vehicle: car (track_id=985, confidence=0.696) bound=[222.95980834960938, 319.8521194458008, 246.95233154296875, 348.30736541748047] dwell 0 sec
+- Spot 9 (spot_9): Occupied since 2026-12-19T18:30:12.257332+00:00
+  vehicle: car (track_id=984, confidence=0.700) bound=[181.69985961914062, 319.05029296875, 228.98373413085938, 345.3394775390625] dwell 0 sec
 - Spot 10 (spot_10): Empty since 2026-12-17T00:05:12.412831+00:00
 - Spot 11 (spot_11): Empty since 2026-12-18T19:10:13.096368+00:00
 - Spot 12 (spot_12): Empty since 2026-12-18T21:35:11.888511+00:00
@@ -30,5 +34,9 @@ spots:
 - Spot 16 (spot_16): Empty since 2026-12-19T04:15:14.573276+00:00
 - Spot 17 (spot_17): Empty since 2026-12-18T01:40:11.317378+00:00
 detections:
-- car (class_id=2, confidence=0.620) xyxy=[222.42831420898438, 318.89129638671875, 280.4321594238281, 347.75482177734375] dwell 0 sec
+- car (class_id=2, confidence=0.780) xyxy=[222.69195556640625, 319.7086486816406, 280.48968505859375, 348.7205505371094] dwell 0 sec
+- car (class_id=2, confidence=0.700) xyxy=[181.69985961914062, 319.05029296875, 228.98373413085938, 345.3394775390625] dwell 0 sec
+- car (class_id=2, confidence=0.696) xyxy=[222.95980834960938, 319.8521194458008, 246.95233154296875, 348.30736541748047] dwell 0 sec
+- car (class_id=2, confidence=0.505) xyxy=[542.521484375, 317.14300537109375, 589.266845703125, 362.68353271484375] dwell 0 sec
+- car (class_id=2, confidence=0.377) xyxy=[342.30865478515625, 318.89373779296875, 398.7618408203125, 359.34820556640625] dwell 0 sec
 output_schema: wct_parking_spot_occupancy_v1
