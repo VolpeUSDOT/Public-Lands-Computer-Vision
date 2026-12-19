@@ -1,15 +1,15 @@
 Willow Creek Trail Parking Lot webcam vehicle feed
 status: ok
-timestamp_utc: 2026-12-19T04:05:11.267409+00:00
+timestamp_utc: 2026-12-19T04:10:13.754880+00:00
 webcam_page_url: https://www.ipcamlive.com/willowcreektrail
-image_url: https://s94.ipcamlive.com/streams/5eyersihbveyviwkz/snapshot.jpg
+image_url: https://s94.ipcamlive.com/streams/5e7qsumytxxgfevz5/snapshot.jpg
 model_path: yolov8m.pt
-vehicle_count: 0
-tracked_vehicle_count: 0
-average_vehicle_dwell_seconds: 
-occupied_spot_count: 0
-empty_spot_count: 17
-message: Detected 0 vehicles; occupied 0 spots
+vehicle_count: 2
+tracked_vehicle_count: 2
+average_vehicle_dwell_seconds: 0.0
+occupied_spot_count: 2
+empty_spot_count: 15
+message: Detected 2 vehicles; occupied 2 spots
 spots:
 - Spot 1 (spot_1): Empty since 2026-12-16T17:15:13.037725+00:00
 - Spot 2 (spot_2): Empty since 2026-12-18T19:00:25.433424+00:00
@@ -25,7 +25,12 @@ spots:
 - Spot 12 (spot_12): Empty since 2026-12-18T21:35:11.888511+00:00
 - Spot 13 (spot_13): Empty since 2026-12-18T21:20:12.880817+00:00
 - Spot 14 (spot_14): Empty since 2026-12-18T14:25:11.790316+00:00
-- Spot 15 (spot_15): Empty since 2026-12-16T23:05:11.525415+00:00
-- Spot 16 (spot_16): Empty since 2026-12-18T20:50:12.758630+00:00
+- Spot 15 (spot_15): Occupied since 2026-12-19T04:10:13.754880+00:00
+  vehicle: car (track_id=938, confidence=0.301) bound=[55.31045150756836, 311.66698455810547, 72.25958251953125, 323.81075286865234] dwell 0 sec
+- Spot 16 (spot_16): Occupied since 2026-12-19T04:10:13.754880+00:00
+  vehicle: car (track_id=937, confidence=0.355) bound=[16.725494384765625, 304.8359375, 72.32662963867188, 325.8222427368164] dwell 0 sec
 - Spot 17 (spot_17): Empty since 2026-12-18T01:40:11.317378+00:00
+detections:
+- car (class_id=2, confidence=0.355) xyxy=[16.725494384765625, 304.8359375, 72.32662963867188, 325.8222427368164] dwell 0 sec
+- car (class_id=2, confidence=0.301) xyxy=[55.31045150756836, 311.66698455810547, 72.25958251953125, 323.81075286865234] dwell 0 sec
 output_schema: wct_parking_spot_occupancy_v1
