@@ -1,43 +1,29 @@
 {
   "status": "ok",
-  "timestamp_utc": "2026-12-21T16:15:15.622385+00:00",
+  "timestamp_utc": "2026-12-21T16:20:13.477814+00:00",
   "webcam_page_url": "https://www.ipcamlive.com/willowcreektrail",
   "image_url": "https://s94.ipcamlive.com/streams/5ebldvcgmisqltnok/snapshot.jpg",
   "model_path": "yolov8m.pt",
-  "vehicle_count": 2,
-  "detected_vehicle_count": 2,
-  "occupied_spot_count": 2,
-  "empty_spot_count": 15,
-  "tracked_vehicle_count": 2,
+  "vehicle_count": 1,
+  "detected_vehicle_count": 1,
+  "occupied_spot_count": 1,
+  "empty_spot_count": 16,
+  "tracked_vehicle_count": 1,
   "average_vehicle_dwell_seconds": 0.0,
   "detections": [
     {
       "class_id": 2,
       "class_name": "car",
-      "confidence": 0.5302528738975525,
+      "confidence": 0.8340997695922852,
       "xyxy": [
-        420.4052734375,
-        314.73822021484375,
-        508.952880859375,
-        345.58001708984375
+        357.61328125,
+        327.4447937011719,
+        414.4642333984375,
+        366.7794494628906
       ],
-      "track_id": 1397,
+      "track_id": 1399,
       "dwell_seconds": 0,
-      "spot_id": "spot_3"
-    },
-    {
-      "class_id": 2,
-      "class_name": "car",
-      "confidence": 0.367103636264801,
-      "xyxy": [
-        359.417724609375,
-        327.6930236816406,
-        415.0047607421875,
-        344.3809509277344
-      ],
-      "track_id": 1398,
-      "dwell_seconds": 0,
-      "spot_id": "spot_5"
+      "spot_id": "spot_4"
     }
   ],
   "spots": [
@@ -112,20 +98,9 @@
           379.0
         ]
       ],
-      "status": "Occupied",
-      "status_since_utc": "2026-12-21T16:15:15.622385+00:00",
-      "vehicle": {
-        "track_id": 1397,
-        "vehicle_type": "car",
-        "vehicle_bound": [
-          420.4052734375,
-          314.73822021484375,
-          508.952880859375,
-          345.58001708984375
-        ],
-        "confidence": 0.5302528738975525,
-        "dwell_seconds": 0
-      }
+      "status": "Empty",
+      "status_since_utc": "2026-12-21T16:20:13.477814+00:00",
+      "vehicle": null
     },
     {
       "spot_id": "spot_4",
@@ -148,9 +123,20 @@
           377.0
         ]
       ],
-      "status": "Empty",
-      "status_since_utc": "2026-12-20T22:55:11.389301+00:00",
-      "vehicle": null
+      "status": "Occupied",
+      "status_since_utc": "2026-12-21T16:20:13.477814+00:00",
+      "vehicle": {
+        "track_id": 1399,
+        "vehicle_type": "car",
+        "vehicle_bound": [
+          357.61328125,
+          327.4447937011719,
+          414.4642333984375,
+          366.7794494628906
+        ],
+        "confidence": 0.8340997695922852,
+        "dwell_seconds": 0
+      }
     },
     {
       "spot_id": "spot_5",
@@ -173,20 +159,9 @@
           372.0
         ]
       ],
-      "status": "Occupied",
-      "status_since_utc": "2026-12-21T16:15:15.622385+00:00",
-      "vehicle": {
-        "track_id": 1398,
-        "vehicle_type": "car",
-        "vehicle_bound": [
-          359.417724609375,
-          327.6930236816406,
-          415.0047607421875,
-          344.3809509277344
-        ],
-        "confidence": 0.367103636264801,
-        "dwell_seconds": 0
-      }
+      "status": "Empty",
+      "status_since_utc": "2026-12-21T16:20:13.477814+00:00",
+      "vehicle": null
     },
     {
       "spot_id": "spot_6",
@@ -489,7 +464,7 @@
       "vehicle": null
     }
   ],
-  "message": "Detected 2 vehicles; occupied 2 spots",
+  "message": "Detected 1 vehicles; occupied 1 spots",
   "error": null,
   "output_schema": "wct_parking_spot_occupancy_v1"
 }
