@@ -1,15 +1,15 @@
 Willow Creek Trail Parking Lot webcam vehicle feed
 status: ok
-timestamp_utc: 2026-12-28T17:20:11.566385+00:00
+timestamp_utc: 2026-12-28T17:25:12.201016+00:00
 webcam_page_url: https://www.ipcamlive.com/willowcreektrail
 image_url: https://s94.ipcamlive.com/streams/5egijk0fqaxayrk48/snapshot.jpg
 model_path: yolov8m.pt
-vehicle_count: 0
-tracked_vehicle_count: 0
-average_vehicle_dwell_seconds: 
-occupied_spot_count: 0
-empty_spot_count: 17
-message: Detected 0 vehicles; occupied 0 spots
+vehicle_count: 2
+tracked_vehicle_count: 2
+average_vehicle_dwell_seconds: 0.0
+occupied_spot_count: 2
+empty_spot_count: 15
+message: Detected 2 vehicles; occupied 2 spots
 spots:
 - Spot 1 (spot_1): Empty since 2026-12-25T23:00:17.598297+00:00
 - Spot 2 (spot_2): Empty since 2026-12-27T21:00:18.800074+00:00
@@ -17,8 +17,10 @@ spots:
 - Spot 4 (spot_4): Empty since 2026-12-27T21:35:11.746645+00:00
 - Spot 5 (spot_5): Empty since 2026-12-28T17:00:17.480153+00:00
 - Spot 6 (spot_6): Empty since 2026-12-28T16:50:12.492877+00:00
-- Spot 7 (spot_7): Empty since 2026-12-28T17:00:17.480153+00:00
-- Spot 8 (spot_8): Empty since 2026-12-27T23:40:13.403648+00:00
+- Spot 7 (spot_7): Occupied since 2026-12-28T17:25:12.201016+00:00
+  vehicle: car (track_id=2854, confidence=0.642) bound=[223.23983764648438, 316.89971923828125, 288.1275634765625, 353.49786376953125] dwell 0 sec
+- Spot 8 (spot_8): Occupied since 2026-12-28T17:25:12.201016+00:00
+  vehicle: car (track_id=2855, confidence=0.352) bound=[184.34017944335938, 317.4434814453125, 234.89620971679688, 346.74969482421875] dwell 0 sec
 - Spot 9 (spot_9): Empty since 2026-12-28T16:55:12.153445+00:00
 - Spot 10 (spot_10): Empty since 2026-12-27T23:10:13.289987+00:00
 - Spot 11 (spot_11): Empty since 2026-12-27T22:30:15.482353+00:00
@@ -28,4 +30,7 @@ spots:
 - Spot 15 (spot_15): Empty since 2026-12-28T00:15:16.425015+00:00
 - Spot 16 (spot_16): Empty since 2026-12-27T21:50:12.467574+00:00
 - Spot 17 (spot_17): Empty since 2026-12-27T21:15:15.555605+00:00
+detections:
+- car (class_id=2, confidence=0.642) xyxy=[223.23983764648438, 316.89971923828125, 288.1275634765625, 353.49786376953125] dwell 0 sec
+- car (class_id=2, confidence=0.352) xyxy=[184.34017944335938, 317.4434814453125, 234.89620971679688, 346.74969482421875] dwell 0 sec
 output_schema: wct_parking_spot_occupancy_v1
